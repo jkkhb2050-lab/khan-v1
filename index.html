@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khan Blog | Front-End Developer</title>
+    <meta name="description" content="Khan - Front-End Developer specializing in React, Vue.js, and modern web technologies. View my portfolio, blog, and get in touch.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">
+                <span class="logo-bracket"><</span>
+                <span class="logo-text">Khan</span>
+                <span class="logo-bracket">/></span>
+            </div>
+            <div class="preloader-bar">
+                <div class="preloader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav-logo">
+                <span class="logo-bracket"><</span>
+                <span class="logo-text">Khan</span>
+                <span class="logo-bracket">/></span>
+            </a>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active">
+                            <span class="nav-number">01.</span> Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">
+                            <span class="nav-number">02.</span> About
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#skills" class="nav-link">
+                            <span class="nav-number">03.</span> Skills
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#projects" class="nav-link">
+                            <span class="nav-number">04.</span> Projects
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#blog" class="nav-link">
+                            <span class="nav-number">05.</span> Blog
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">
+                            <span class="nav-number">06.</span> Contact
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="nav-actions">
+                <a href="#contact" class="nav-cta">
+                    <span>Let's Talk</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <button class="nav-toggle" id="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="hero-container container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        <span class="badge-text">Available for freelance work</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        <span class="title-greeting">Hi, my name is</span>
+                        <span class="title-name">Khan</span>
+                        <span class="title-role">I build things for the web.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        I'm a <strong>Front-End Developer</strong> specializing in building exceptional 
+                        digital experiences. Currently, I'm focused on creating accessible, 
+                        human-centered products using modern web technologies.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View My Work</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <span>Get In Touch</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-count="50">0</span>
+                            <span class="stat-plus">+</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="5">0</span>
+                            <span class="stat-plus">+</span>
+                            <span class="stat-label">Years Exp</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="30">0</span>
+                            <span class="stat-plus">+</span>
+                            <span class="stat-label">Clients</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <div class="image-frame">
+                            <img src="images/profile.png" alt="Khan - Front-End Developer" class="profile-img">
+                        </div>
+                        <div class="image-decoration dec-1"></div>
+                        <div class="image-decoration dec-2"></div>
+                        <div class="image-decoration dec-3"></div>
+                    </div>
+                    <div class="floating-icons">
+                        <div class="floating-icon icon-1">
+                            <i class="fab fa-react"></i>
+                        </div>
+                        <div class="floating-icon icon-2">
+                            <i class="fab fa-js-square"></i>
+                        </div>
+                        <div class="floating-icon icon-3">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <div class="floating-icon icon-4">
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-scroll">
+                <a href="#about" class="scroll-down">
+                    <span class="scroll-text">Scroll Down</span>
+                    <div class="scroll-icon">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </a>
+            </div>
+
+            <div class="hero-socials">
+                <a href="#" class="social-link" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <div class="social-line"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-number">02.</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-image">
+                        <div class="about-img-wrapper">
+                            <img src="images/about.png" alt="About Khan" class="about-img">
+                            <div class="about-experience">
+                                <span class="exp-number">5+</span>
+                                <span class="exp-text">Years of Experience</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-text">
+                        <div class="about-description">
+                            <p>
+                                Hello! My name is Khan and I enjoy creating things that live on the internet. 
+                                My interest in web development started back in 2019 when I decided to try 
+                                editing custom Tumblr themes — turns out hacking together a custom reblog 
+                                button taught me a lot about HTML & CSS!
+                            </p>
+                            <p>
+                                Fast-forward to today, and I've had the privilege of working at 
+                                <strong>a start-up</strong>, <strong>a huge corporation</strong>, and 
+                                <strong>a digital agency</strong>. My main focus these days is building 
+                                accessible, inclusive products and digital experiences at 
+                                <strong>Front-End Development</strong>.
+                            </p>
+                            <p>
+                                I also recently launched a course that covers everything you need to 
+                                build a web app with the <strong>React</strong> ecosystem.
+                            </p>
+                        </div>
+
+                        <div class="about-tech">
+                            <h3 class="tech-title">Technologies I've been working with:</h3>
+                            <ul class="tech-list">
+                                <li><i class="fas fa-chevron-right"></i> JavaScript (ES6+)</li>
+                                <li><i class="fas fa-chevron-right"></i> React.js</li>
+                                <li><i class="fas fa-chevron-right"></i> Vue.js</li>
+                                <li><i class="fas fa-chevron-right"></i> TypeScript</li>
+                                <li><i class="fas fa-chevron-right"></i> Node.js</li>
+                                <li><i class="fas fa-chevron-right"></i> HTML5 & CSS3</li>
+                                <li><i class="fas fa-chevron-right"></i> Sass/SCSS</li>
+                                <li><i class="fas fa-chevron-right"></i> Tailwind CSS</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-number">03.</span>
+                    <h2 class="section-title">Skills & Experience</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="skills-content">
+                    <div class="skills-tabs">
+                        <button class="tab-btn active" data-tab="frontend">
+                            <i class="fas fa-code"></i>
+                            <span>Front-End</span>
+                        </button>
+                        <button class="tab-btn" data-tab="backend">
+                            <i class="fas fa-server"></i>
+                            <span>Back-End</span>
+                        </button>
+                        <button class="tab-btn" data-tab="tools">
+                            <i class="fas fa-tools"></i>
+                            <span>Tools</span>
+                        </button>
+                    </div>
+
+                    <div class="skills-panels">
+                        <div class="tab-panel active" id="frontend">
+                            <div class="skills-grid">
+                                <div class="skill-card">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-html5"></i>
+                                    </div>
+                                    <h4 class="skill-name">HTML5</h4>
+                                    <div class="skill-level">
+                                        <div class="level-bar" data-level="95"></div>
+                                    </div>
+                                    <span class="skill-percent">95%</span>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-css3-alt"></i>
+                                    </div>
+                                    <h4 class="skill-name">CSS3</h4>
+                                    <div class="skill-level">
+                                        <div class="level-bar" data-level="90"></div>
+                                    </div>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-js-square"></i>
+                                    </div>
+                                    <h4 class="skill-name">JavaScript</h4>
+                                    <div class="skill-level">
+                                        <div class="level-bar" data-level="92"></div>
+                                    </div>
+                                    <span class="skill-percent">92%</span>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-react"></i>
+                                    </div>
+                                    <h4 class="skill-name">React.js</h4>
+                                    <div class="skill-level">
+                                        <div class="level-bar" data-level="88"></div>
+                                    </div>
+                                    <span class="skill-percent">88%</span>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-vuejs"></i>
+                                    </div>
+                                    <h4 class="skill-name">Vue.js</h4>
+                                    <div class="skill-level">
+                                        <div class="level-bar" data-level="85"></div>
+                                    </div>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-sass"></i>
+                                    </div>
+                                    <h4 class="skill-name">Sass</h4>
+                                    <div class="skill-level">
+                                        <div class="level-bar" data-level="88"></div>
+                                    </div>
+                                    <span class="skill-percent">88%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-panel" id="backend">
+                            <div class="skills-grid">
+                                <div class="skill-card">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-node-js"></i>
+                                    </div>
+                                    <h4 class="skill-name">Node.js</h4>
+                                    <div class="skill-level">
+                                        <div class="level-bar" data-level="75"></div>
+                                    </div>
+                                    <span class="skill-percent">75%</span>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-icon">
+                                        <i class="fas fa-database"></i>
+                                    </div>
+                                    <h4 class="skill-name">MongoDB</h4>
+                                    <div class="skill-level">
+                                        <div class="level-bar" data-level="70"></div>
+                                    </div>
+                                    <span class="skill-percent">70%</span>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-php"></i>
+                                    </div>
+                                    <h4 class="skill-name">PHP</h4>
+                                    <div class="skill-level">
+                                        <div class="level-bar" data-level="65"></div>
+                                    </div>
+                                    <span class="skill-percent">65%</span>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-icon">
+                                        <i class="fas fa-database"></i>
+                                    </div>
+                                    <h4 class="skill-name">MySQL</h4>
+                                    <div class="skill-level">
+                                        <div class="level-bar" data-level="68"></div>
+                                    </div>
+                                    <span class="skill-percent">68%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-panel" id="tools">
+                            <div class="skills-grid">
+                                <div class="skill-card">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-git-alt"></i>
+                                    </div>
+                                    <h4 class="skill-name">Git</h4>
+                                    <div class="skill-level">
+                                        <div class="level-bar" data-level="90"></div>
+                                    </div>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-github"></i>
+                                    </div>
+                                    <h4 class="skill-name">GitHub</h4>
+                                    <div class="skill-level">
+                                        <div class="level-bar" data-level="88"></div>
+                                    </div>
+                                    <span class="skill-percent">88%</span>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-figma"></i>
+                                    </div>
+                                    <h4 class="skill-name">Figma</h4>
+                                    <div class="skill-level">
+                                        <div class="level-bar" data-level="80"></div>
+                                    </div>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-npm"></i>
+                                    </div>
+                                    <h4 class="skill-name">NPM</h4>
+                                    <div class="skill-level">
+                                        <div class="level-bar" data-level="85"></div>
+                                    </div>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-icon">
+                                        <i class="fas fa-terminal"></i>
+                                    </div>
+                                    <h4 class="skill-name">Terminal</h4>
+                                    <div class="skill-level">
+                                        <div class="level-bar" data-level="85"></div>
+                                    </div>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-docker"></i>
+                                    </div>
+                                    <h4 class="skill-name">Docker</h4>
+                                    <div class="skill-level">
+                                        <div class="level-bar" data-level="60"></div>
+                                    </div>
+                                    <span class="skill-percent">60%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-number">04.</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="images/project-1.png" alt="E-Commerce Platform">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link" aria-label="View Project">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link" aria-label="View Code">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">Featured Project</span>
+                            <h3 class="project-title">E-Commerce Platform</h3>
+                            <div class="project-description">
+                                <p>A full-featured e-commerce platform built with React, Node.js, and MongoDB. Features include user authentication, payment integration, and admin dashboard.</p>
+                            </div>
+                            <ul class="project-tech">
+                                <li>React</li>
+                                <li>Node.js</li>
+                                <li>MongoDB</li>
+                                <li>Stripe</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="images/project-2.png" alt="Task Management App">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link" aria-label="View Project">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link" aria-label="View Code">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">Featured Project</span>
+                            <h3 class="project-title">Task Management App</h3>
+                            <div class="project-description">
+                                <p>A drag-and-drop task management application with real-time updates, team collaboration features, and progress tracking.</p>
+                            </div>
+                            <ul class="project-tech">
+                                <li>Vue.js</li>
+                                <li>Firebase</li>
+                                <li>Vuex</li>
+                                <li>SCSS</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="images/project-3.png" alt="Weather Dashboard">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link" aria-label="View Project">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link" aria-label="View Code">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">Featured Project</span>
+                            <h3 class="project-title">Weather Dashboard</h3>
+                            <div class="project-description">
+                                <p>A beautiful weather dashboard with location-based forecasts, interactive maps, and detailed weather analytics.</p>
+                            </div>
+                            <ul class="project-tech">
+                                <li>React</li>
+                                <li>OpenWeather API</li>
+                                <li>Chart.js</li>
+                                <li>Tailwind</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Project 4 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="images/project-4.png" alt="Social Media Dashboard">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link" aria-label="View Project">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link" aria-label="View Code">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">Featured Project</span>
+                            <h3 class="project-title">Social Media Dashboard</h3>
+                            <div class="project-description">
+                                <p>A comprehensive social media analytics dashboard with real-time data visualization and performance tracking.</p>
+                            </div>
+                            <ul class="project-tech">
+                                <li>Next.js</li>
+                                <li>TypeScript</li>
+                                <li>PostgreSQL</li>
+                                <li>D3.js</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="projects-cta">
+                    <a href="#" class="btn btn-outline">
+                        <span>View All Projects</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section class="blog section" id="blog">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-number">05.</span>
+                    <h2 class="section-title">Latest Articles</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="blog-grid">
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <img src="images/blog-1.png" alt="Blog Post">
+                            <span class="blog-category">React</span>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="far fa-calendar"></i> Feb 15, 2026</span>
+                                <span><i class="far fa-clock"></i> 5 min read</span>
+                            </div>
+                            <h3 class="blog-title">
+                                <a href="#">Mastering React Hooks: A Complete Guide</a>
+                            </h3>
+                            <p class="blog-excerpt">
+                                Learn how to use React Hooks effectively to build modern, efficient React applications.
+                            </p>
+                            <a href="#" class="blog-link">
+                                <span>Read More</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <img src="images/blog-2.png" alt="Blog Post">
+                            <span class="blog-category">JavaScript</span>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="far fa-calendar"></i> Feb 10, 2026</span>
+                                <span><i class="far fa-clock"></i> 7 min read</span>
+                            </div>
+                            <h3 class="blog-title">
+                                <a href="#">Modern JavaScript Features You Should Know</a>
+                            </h3>
+                            <p class="blog-excerpt">
+                                Explore the latest JavaScript features and how to use them in your projects.
+                            </p>
+                            <a href="#" class="blog-link">
+                                <span>Read More</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <img src="images/blog-3.png" alt="Blog Post">
+                            <span class="blog-category">CSS</span>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="far fa-calendar"></i> Feb 5, 2026</span>
+                                <span><i class="far fa-clock"></i> 4 min read</span>
+                            </div>
+                            <h3 class="blog-title">
+                                <a href="#">CSS Grid vs Flexbox: When to Use Which</a>
+                            </h3>
+                            <p class="blog-excerpt">
+                                A comprehensive comparison of CSS Grid and Flexbox with practical examples.
+                            </p>
+                            <a href="#" class="blog-link">
+                                <span>Read More</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="blog-cta">
+                    <a href="#" class="btn btn-outline">
+                        <span>View All Articles</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-number">06.</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3 class="contact-heading">Let's work together</h3>
+                        <p class="contact-description">
+                            I'm currently looking for new opportunities. Whether you have a question 
+                            or just want to say hi, I'll try my best to get back to you!
+                        </p>
+
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="contact-label">Email</span>
+                                    <a href="mailto:JK.KHB2050@GMAIL.COM">JK.KHB2050@GMAIL.COM</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="contact-label">Phone</span>
+                                    <a href="tel:0794598807">0794598807</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="contact-label">Location</span>
+                                    <span>Kabul, Afghanistan</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-socials">
+                            <a href="#" class="social-btn" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="social-btn" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="social-btn" aria-label="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-btn" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Your message..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-bracket"><</span>
+                    <span class="logo-text">Khan</span>
+                    <span class="logo-bracket">/></span>
+                </div>
+                <p class="footer-text">
+                    Designed & Built by Khan
+                </p>
+                <p class="footer-copyright">
+                    © 2026 Khan Blog. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
